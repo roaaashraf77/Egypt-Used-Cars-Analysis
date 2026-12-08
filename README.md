@@ -36,7 +36,7 @@ That leaves **19,229 listings (98.6%)**. A missing fuel type is not an error, so
 
 Median asking price **700,000 EGP**, average **1,209,564 EGP** - the average sits far above the median because of a long luxury tail. 95% of listings ask 4 million EGP or less. There are **121 brands** and **963 models**, and **81.3%** of listings are automatic.
 
-![Asking price distribution](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/01_price_distribution.png)
+![Asking price distribution](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/11-01_price_distribution.png)
 
 ### 2. Age looks like a cliff, and the cliff is a trap
 
@@ -48,7 +48,7 @@ What changes is *what is for sale*. Share of listings that are Mercedes, BMW or 
 | --- | --- | --- | --- | --- | --- |
 | Premium share | 17% | 23% | 33% | 12% | 11% |
 
-![Asking price by age](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/02_price_by_age_naive.png)
+![Asking price by age](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/12-02_price_by_age_naive.png)
 
 ### 3. Brand against itself: how much value a car keeps
 
@@ -64,31 +64,31 @@ Setting each brand's own 0-2 year old median price to 100, a 16+ year old car as
 
 The luxury brands hold their price best in the first years (BMW at 92 after 3-5 years) and lose the most over the long run (Mercedes 17, BMW 19 after 16+ years), while the mass-market brands lose more early and flatten out later (Hyundai 29, Toyota 28). Kia drops fastest in the early years of any brand here, to 60 within 3-5 years.
 
-![Brand depreciation](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/03_brand_depreciation.png)
+![Brand depreciation](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/13-03_brand_depreciation.png)
 
 ### 4. What the market is made of
 
 Hyundai is the most listed brand (1,707 listings, median **610,000 EGP**) and Mercedes is second (1,655 listings, median **2,850,000 EGP**): the most common brand and the most expensive common brand are neighbours in volume. Fiat is the cheapest of the top 12 (673 listings, median **220,000 EGP**).
 
-![Top brands](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/04_top_brands.png)
+![Top brands](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/19-04_top_brands.png)
 
 ### 5. Gearbox: the gap is mostly age
 
 Automatic cars ask a median **850,000 EGP** against **250,000 EGP** for manual ones. That is a 3.4x gap, and it is not evidence that the gearbox creates it: the median automatic listing is **5 years old** and the median manual listing is **18 years old**. In this data, "manual" mostly means "old car".
 
-![Transmission](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/05_transmission.png)
+![Transmission](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/10-05_transmission.png)
 
 ### 6. Fuel: electric and hybrid are a small, new, expensive slice
 
 Electric cars ask a median **2,250,000 EGP** and hybrids **2,300,000 EGP**, against **700,000 EGP** for petrol. But there are only 303 electric and 199 hybrid listings, and their median age is 1 and 3 years, so this is a young-cars comparison more than a fuel comparison.
 
-![Fuel type](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/06_fuel_type.png)
+![Fuel type](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/20-06_fuel_type.png)
 
 ### 7. Mileage: a real gradient with a broken first bar
 
 Median asking price falls steadily with reported mileage: **1,450,000 EGP** for 1-50k km, **800,000** for 50-100k, **660,000** for 100-150k, **525,000** for 150-200k and **390,000** above 200k km. The `0 km` bar (5,038 listings, 26% of the market) cannot be read as "new cars": many old listings simply leave the field empty.
 
-![Mileage](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/07_mileage.png)
+![Mileage](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/21-07_mileage.png)
 
 ## What I would do next
 
@@ -102,9 +102,11 @@ Median asking price falls steadily with reported mileage: **1,450,000 EGP** for 
 | File | What it is |
 | --- | --- |
 | [`egypt_used_cars_analysis.ipynb`](egypt_used_cars_analysis.ipynb) | The analysis, cell by cell, with comments and printed results |
-| [`data/egypt_used_cars_raw.csv`](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/egypt_used_cars_raw.csv) | The raw listings, exactly as downloaded (release asset, 1.5 MB) |
-| [`data/egypt_used_cars_clean.csv`](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/egypt_used_cars_clean.csv) | The cleaned table the findings are based on (release asset, 1.7 MB) |
+| [`data/egypt_used_cars_raw.csv`](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/22-egypt_used_cars_raw.csv) | The raw listings, exactly as downloaded (release asset, 1.5 MB) |
+| [`data/egypt_used_cars_clean.csv`](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/download/v1.0/23-egypt_used_cars_clean.csv) | The cleaned table the findings are based on (release asset, 1.7 MB) |
 | [`charts/`](https://github.com/roaaashraf77/Egypt-Used-Cars-Analysis/releases/tag/v1.0) | The seven charts as PNG files (release assets) |
+
+GitHub added a number in front of each file name when the files were attached to the release, so a download link reads `11-01_price_distribution.png`; the links above point at the right file.
 
 The notebook downloads the raw data from Hugging Face if the local copy is missing, so it can be run from a clean checkout.
 
